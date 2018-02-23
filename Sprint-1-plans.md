@@ -19,7 +19,7 @@
  - Hours required: 30
  - Test-cases:
    - Import various data-sets and be able to view the data within them in the webpage
-   - Try importing invalid data-sets and ensure error messages appear
+   - Try importing invalid data-sets and ensure clear error messages appear
    - Try importing very large data-sets to see what sizes should be supported
 
 ### Story 3:
