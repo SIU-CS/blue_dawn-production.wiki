@@ -1,0 +1,44 @@
+## Sprint goals:
+ - Decide on development stack
+ - Start on User-facing interface of web-page
+ - [add more here]
+
+
+### Story 1:
+ - As a user, I want a functional UI that is both easy to use and is familiar.
+ - Difficulty: Medium
+ - Hours Requires: 20
+ - Test-cases:
+   - Be able to navigate the site with ease
+   - Try breaking the site by doing abnormal activity
+   - Be able to have someone who has never used the site able to navigate it
+
+### Story 2:
+ -  As a researcher, I want to be able to import excel sheets and csv's. From these I want to be able to get multiple questions into the web application.
+ - Difficulty: Medium-Large
+ - Hours required: 30
+ - Test-cases:
+   - Import various data-sets and be able to view the data within them in the webpage
+   - Try importing invalid data-sets and ensure error messages appear
+   - Try importing very large data-sets to see what sizes should be supported
+
+### Story 3:
+ - Must finish Story 1, 2 first
+ - As a researcher I want to be able to make custom tags for my data.
+ - Difficulty: Small
+ - Hours required: 10
+ - Test-cases
+   - Create custom tags and ensure that they are view-able above the data
+   - Disallow the user to create tags of the same name
+   - Ability to add or remove tags dynamically
+
+### Story 4:
+ - Must finish Story's 1, 2, and 3 first
+ - As an analyst I want to be able to assign these tags to my data-sets.
+ - Difficulty: Medium
+ - Hours required: 20
+ - Test-cases
+   - Be able to acocciate a tag with the dataset
+   - Be able to assign multiple tags to one thing in the data
+   - Be able to remove tags from the data
+   - Ensure that if you leave the dataset and come back, the associated tags are still there
