@@ -16,7 +16,7 @@
 ### Story 2:
  -  As a researcher, I want to be able to import excel sheets and csv's. From these I want to be able to get multiple questions into the web application.
  - Difficulty: Medium-Large
- - Hours required: 30
+ - Hours required: 24
  - Test-cases:
    - Import various data-sets and be able to view the data within them in the webpage
    - Try importing invalid data-sets and ensure clear error messages appear
@@ -26,7 +26,7 @@
  - Must finish Story 1, 2 first
  - As a researcher I want to be able to make custom tags for my data.
  - Difficulty: Small
- - Hours required: 10
+ - Hours required: 12
  - Test-cases
    - Create custom tags and ensure that they are view-able above the data
    - Disallow the user to create tags of the same name
@@ -36,9 +36,9 @@
  - Must finish Story's 1, 2, and 3 first
  - As an analyst I want to be able to assign these tags to my data-sets.
  - Difficulty: Medium
- - Hours required: 20
+ - Hours required: 24
  - Test-cases
-   - Be able to acocciate a tag with the dataset
+   - Be able to associate a tag with the data-set
    - Be able to assign multiple tags to one thing in the data
    - Be able to remove tags from the data
    - Ensure that if you leave the dataset and come back, the associated tags are still there
