@@ -4,7 +4,7 @@
  - [add more here]
 
 
-### Story 1:
+### [Story 1](https://github.com/SIU-CS/blue_dawn-production/issues/13):
  - As a user, I want a functional UI that is both easy to use and is familiar.
  - Difficulty: Medium
  - Hours Requires: 20
@@ -13,7 +13,7 @@
    - Try breaking the site by doing abnormal activity
    - Be able to have someone who has never used the site able to navigate it
 
-### Story 2:
+### [Story 2](https://github.com/SIU-CS/blue_dawn-production/issues/3):
  -  As a researcher, I want to be able to import excel sheets and csv's. From these I want to be able to get multiple questions into the web application.
  - Difficulty: Medium-Large
  - Hours required: 24
@@ -22,7 +22,7 @@
    - Try importing invalid data-sets and ensure clear error messages appear
    - Try importing very large data-sets to see what sizes should be supported
 
-### Story 3:
+### [Story 3](https://github.com/SIU-CS/blue_dawn-production/issues/5):
  - Must finish Story 1, 2 first
  - As a researcher I want to be able to make custom tags for my data.
  - Difficulty: Small
@@ -32,7 +32,7 @@
    - Disallow the user to create tags of the same name
    - Ability to add or remove tags dynamically
 
-### Story 4:
+### [Story 4](https://github.com/SIU-CS/blue_dawn-production/issues/6) ([also](https://github.com/SIU-CS/blue_dawn-production/issues/7)):
  - Must finish Story's 1, 2, and 3 first
  - As an analyst I want to be able to assign these tags to my data-sets.
  - Difficulty: Medium
