@@ -37,8 +37,8 @@
    - Disallow the user to create tags of the same name
    - Ability to add or remove tags dynamically
  - Acceptance Criteria
-   - 
-   - 
+   - Throw error on creation of tags with the same name (case-sensitive)
+   - Must be able to create an arbitrary number of tags
    - 
 
 ### [Story 4](https://github.com/SIU-CS/blue_dawn-production/issues/6) ([also](https://github.com/SIU-CS/blue_dawn-production/issues/7)):
