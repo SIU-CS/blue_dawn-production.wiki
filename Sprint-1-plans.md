@@ -21,14 +21,11 @@
  -  As a researcher, I want to be able to import excel sheets and csv's. From these I want to be able to get multiple questions into the web application.
  - Difficulty: Medium-Large
  - Hours required: 24
- - Test-cases:
-   - Import various data-sets and be able to view the data within them in the webpage
-   - Try importing invalid data-sets and ensure clear error messages appear
-   - Try importing very large data-sets to see what sizes should be supported
  - Acceptance Criteria
-   - 
-   - 
-   - 
+   - Must be able to import ".csv"
+   - Must be able to import ".xlxs"
+   - Must be able to handle arbitrary number of questions
+   - Must throw error on incorrect file formats
 
 ### [Story 3](https://github.com/SIU-CS/blue_dawn-production/issues/5):
  - Must finish Story 1, 2 first
