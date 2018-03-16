@@ -5,6 +5,10 @@ _(I likely forgot some things, please add on)_
 Python 3.6  `sudo apt-get install python3`  
 MySQL: `sudo apt-get install mysql-server` * Will prompt for a root password while setting up, this is optional   
 Pip: `sudo apt-get install python3-pip`
+
+Django my complain without these:  
+`sudo apt-get install libmysqlclient-dev`  
+`pip3 install mysqlclient`
      
 Run `sudo pip3 install -r requirements.txt` in the root directory of the project to automatically install all required python libraries
 
