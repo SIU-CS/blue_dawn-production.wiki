@@ -22,7 +22,7 @@ Run mysql: `sudo mysql -u root -p`
 Create database in mysql: `CREATE DATABASE BlueDawnAnalysis;`
 Run migrations (initialize the database): `./manage.py migrate`
 
-Database settings are contained in the file website/settings.py. Here you can change any information that is needed for you locally, like password for mysql.
+Database settings are contained in the file website/settings.py. Here you can change any information that is needed for you locally, like password for mysql. **(Make sure you don't commit your password!)**
 
 # Running the Server
 `./manage.py runserver`: Run the server. Website can be accessed on 127.0.0.1:8000 or localhost:8000.  
