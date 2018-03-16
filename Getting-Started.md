@@ -1,0 +1,27 @@
+_(commands are assuming Ubuntu. translate apt-get and systemctl to the equivalents for other distros)_  
+_(I likely forgot some things, please add on)_
+
+# Requirements
+Python 3.6  `sudo apt-get install python3`  
+MySQL: `sudo apt-get install mysql-server` * Will prompt for a root password while setting up, this is optional   
+Pip: `sudo apt-get install python3-pip`
+     
+Run `sudo pip3 install -r requirements.txt` in the root directory of the project to automatically install all required python libraries
+
+
+# Database
+Enable and start mysql server:  
+`sudo systemctl enable mysqld`  
+`sudo systemctl start mysqld`  
+
+Run mysql: `sudo mysql -u root -p`  
+Create database in mysql: `CREATE DATABASE BlueDawnAnalysis;`
+Run migrations (initialize the database): `./manage.py migrate`
+
+Database settings are contained in the file website/settings.py. Here you can change any information that is needed for you locally, like password for mysql.
+
+# Running the Server
+`./manage.py runserver`: Run the server. Website can be accessed on 127.0.0.1:8000 or localhost:8000.  
+`./managepy createsuperuser`: Create a superuser account on the website.
+
+  
