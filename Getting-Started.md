@@ -27,6 +27,7 @@ Database settings are contained in the file website/settings.py. Here you can ch
 
 # Running the Server
 `./manage.py runserver`: Run the server. Website can be accessed on 127.0.0.1:8000 or localhost:8000.  
+(Similar to above, you may need to run `sudo python3 manage.py runserver`)
 `./managepy createsuperuser`: Create a superuser account on the website.
-
+(May also apply to this, although that is untested)
   
