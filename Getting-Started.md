@@ -29,5 +29,11 @@ Database settings are contained in the file website/settings.py. Here you can ch
 `./manage.py runserver`: Run the server. Website can be accessed on 127.0.0.1:8000 or localhost:8000.  
 (Similar to above, you may need to run `sudo python3 manage.py runserver`)
 `./managepy createsuperuser`: Create a superuser account on the website.
-(May also apply to this, although that is untested)
+(May also apply to this(`sudo python3 manage.py createsuperuser`), although that is untested)
+
+# Importing Data
+You will need first login to the admin page (127.0.0.1:8000/admin)
+Then enter the credentials on the user you made and login
+Now you can upload data! 👍 
+
   
