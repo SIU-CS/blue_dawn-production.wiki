@@ -47,4 +47,4 @@ Follow the setup wizard.  If it says there is an issue connecting to python 3.5,
 
 Finally, install django using pip: pip install django 
 
-To run python, pip, or MySQL you may need to have administrator privileges.
+To run python, pip, or MySQL you may need to have administrator privileges (when opening powershell, right-click and select "run as administrator").
