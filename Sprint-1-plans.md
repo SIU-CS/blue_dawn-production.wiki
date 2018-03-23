@@ -1,10 +1,10 @@
 ## Sprint goals:
- - [Complete]      Decide on development stack
- - [Not Finished]  Start on front-end interface of web-page
- - [Not Finished]  Add ability to import csv and xlsx documents
- - [Not Finished]  Add ability to convert document to an XML document
+ - [Complete]  Decide on development stack
+ - [Complete]  Start on front-end interface of web-page
+ - [Complete]  Add ability to import CSV and XLSX documents
+ - [Complete]  Add ability to convert document to a JSON file
  - [Not Finished]  Add ability to tag given data
- - [Not Finished]  Add ability to import multiple questions
+ - [Complete]  Add ability to import multiple questions
 
 
 ### [Story 1](https://github.com/SIU-CS/blue_dawn-production/issues/13):
