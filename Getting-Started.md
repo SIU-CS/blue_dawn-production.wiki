@@ -45,6 +45,6 @@ Next, you will need MySQL https://dev.mysql.com/downloads/installer/
 
 Follow the setup wizard.  If it says there is an issue connecting to python 3.5, ignore it.  I haven't had any issues without the connectors.
 
-Finally, install django using pip: pip install django 
+Finally, install django using pip: `pip install -r requirements.txt`
 
 To run python, pip, or MySQL you may need to have administrator privileges (when opening powershell, right-click and select "run as administrator").
