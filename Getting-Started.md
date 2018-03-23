@@ -36,4 +36,10 @@ You will need first login to the admin page (127.0.0.1:8000/admin)
 Then enter the credentials on the user you made and login
 Now you can upload data! 👍 
 
-  
+# If You Are Using Windows...
+You will need Python 3.5 minimum https://www.python.org/downloads/  
+Once you download Python, unzip the folder and follow the instructions in the readme file.  Make sure python and pip are on your path.  For help changing your path, here are some steps https://www.howtogeek.com/118594/how-to-edit-your-system-path-for-easy-command-line-access/
+Next, you will need MySQL https://dev.mysql.com/downloads/installer/
+Follow the setup wizard.  If it says there is an issue connecting to python 3.5, ignore it.  I haven't had any issues without the connectors.
+Finally, install django using pip: pip install django 
+To run python, pip, or MySQL you may need to have administrator privileges.
