@@ -4,10 +4,10 @@
  - Difficulty: Medium
  - Hours required: 24
  - Acceptance Criteria
-   -(Done) Must be able to store values of tags for a given set of questions and answers
-   -(Done) Must be able to add tags to a given piece of data
-   -(Need to finish) Must be able to remove tags from a given piece of data
-   -(Done) Must be able to retrieve tagged data-sets from database
+   - (Done) Must be able to store values of tags for a given set of questions and answers
+   - (Done) Must be able to add tags to a given piece of data
+   - (Need to finish) Must be able to remove tags from a given piece of data
+   - (Done) Must be able to retrieve tagged data-sets from database
 
 ### [Story 6]()
   - As a future developer, I want to be able to maintain and continue development of the this software.
