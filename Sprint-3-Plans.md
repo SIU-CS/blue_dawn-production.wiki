@@ -11,8 +11,8 @@
 
 ### [Story 6]()
   - As a future developer, I want to be able to maintain and continue development of the this software.
-  - Difficulty: 
-  - Hours required: 
+  - Difficulty: Medium-Large
+  - Hours required: 30
   - Acceptance Criteria
     - Verify a wiki-page is created and is not overly complicated
     - Check that the code could have modules removed and it not effect the majority of the site
