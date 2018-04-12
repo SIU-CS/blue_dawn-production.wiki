@@ -10,7 +10,7 @@
     - Not managing other projects
   - Overplanning/over-estimation
     - Steeper learning curve then expected on Django
-  - Dependencey issues
+  - Dependency issues
     - Each task depended on the next
   - Too much re-building
     - Not enough planning in regards to this
