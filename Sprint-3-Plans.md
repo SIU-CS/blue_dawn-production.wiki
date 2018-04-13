@@ -1,8 +1,8 @@
 ### [Story 4](https://github.com/SIU-CS/blue_dawn-production/issues/6) ([also](https://github.com/SIU-CS/blue_dawn-production/issues/7)):
  - Must finish Story 3 first
  - As an analyst I want to be able to assign custom tags to my data-sets.
- - Difficulty: Medium
- - Hours required: 24
+ - Difficulty: Small
+ - Hours required: 12
  - Acceptance Criteria
    - (Done) Must be able to store values of tags for a given set of questions and answers
    - (Done) Must be able to add tags to a given piece of data
@@ -21,4 +21,15 @@
     - Ensure that without any prior knowledge, a user can install our software and get it running
 
 ### [Story 7]()
-  - TODO
+  - As a user, I want to be able to select the individual columns that I want to tag from my imported set.
+  - Difficulty: Medium-Large
+  - Hours required: 30
+  - Acceptance Criteria
+    -
+
+### [Story 8]()
+  - As a user, I want a better visual experience than other currently available software (ie CAT). 
+  - Difficulty: Medium
+  - Hours required: 18
+  - Acceptance Criteria
+    - 
