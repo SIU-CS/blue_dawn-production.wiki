@@ -9,7 +9,7 @@
    - (Need to finish) Must be able to remove tags from a given piece of data
    - (Done) Must be able to retrieve tagged data-sets from database
 
-### [Story 6]()
+### [Story 6](https://github.com/SIU-CS/blue_dawn-production/issues/8)
   - As a future developer, I want to be able to maintain and continue development of the this software.
   - Difficulty: Medium-Large
   - Hours required: 30
@@ -21,14 +21,14 @@
     - Ensure that without any prior knowledge, a user can install our software and get it running
     - Ensure that the website runs properly on an Apache webserver
 
-### [Story 7]()
+### [Story 7](https://github.com/SIU-CS/blue_dawn-production/issues/3)
   - As a user, I want to be able to select the individual columns that I want to tag from my imported set.
   - Difficulty: Medium-Large
   - Hours required: 30
   - Acceptance Criteria
     -
 
-### [Story 8]()
+### [Story 8](https://github.com/SIU-CS/blue_dawn-production/issues/13)
   - As a user, I want a better visual experience than other currently available software (ie CAT). 
   - Difficulty: Medium
   - Hours required: 18
