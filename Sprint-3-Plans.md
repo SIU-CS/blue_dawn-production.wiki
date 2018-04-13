@@ -19,6 +19,7 @@
     - Verify all code is well commented
     - Make sure that someone who has not developed on the project can pick up the code easily
     - Ensure that without any prior knowledge, a user can install our software and get it running
+    - Ensure that the website runs properly on an Apache webserver
 
 ### [Story 7]()
   - As a user, I want to be able to select the individual columns that I want to tag from my imported set.
@@ -36,3 +37,4 @@
     - All pages shall not use the default bootstrap theme
     - Ensure that tags' texts do not overflow onto the table
     - Logo will no longer be "BDA" text
+    - The site must be compatible with Internet Explorer (IE) 11, Firefox, and Chrome 
