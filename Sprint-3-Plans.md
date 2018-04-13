@@ -32,4 +32,7 @@
   - Difficulty: Medium
   - Hours required: 18
   - Acceptance Criteria
-    - 
+    - Footer must snap to the bottom of all pages
+    - All pages shall not use the default bootstrap theme
+    - Ensure that tags' texts do not overflow onto the table
+    - Logo will no longer be "BDA" text
