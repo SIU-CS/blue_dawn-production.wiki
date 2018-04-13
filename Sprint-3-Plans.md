@@ -27,7 +27,7 @@
   - Hours required: 30
   - Acceptance Criteria
 
-### [Story 8](https://github.com/SIU-CS/blue_dawn-production/issues/13)([also](https://github.com/SIU-CS/blue_dawn-production/issues/14))
+### [Story 8](https://github.com/SIU-CS/blue_dawn-production/issues/13) ([also](https://github.com/SIU-CS/blue_dawn-production/issues/14))
   - As a user, I want a better visual experience than other currently available software (ie CAT). 
   - Difficulty: Medium
   - Hours required: 18
